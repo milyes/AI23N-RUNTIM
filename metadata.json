@@ -1,0 +1,6 @@
+{
+  "name": "Milyes AI Terminal Super Emulator",
+  "description": "Interactive cybernetic terminal AI emulator with dynamic VFS JavaScript plugin architecture, AI shell execution, multi-agent chat, script runner, system monitor, matrix visualizer, and custom tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
